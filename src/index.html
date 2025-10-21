@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DICOM Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DICOM Viewer</h1>
+            <p class="subtitle">Simple Medical Image Viewer</p>
+        </header>
+
+        <div class="controls">
+            <div class="file-input-wrapper">
+                <input type="file" id="fileInput" accept=".dcm,.dicom" />
+                <label for="fileInput" class="file-label">Choose DICOM File</label>
+            </div>
+
+            <div class="tool-buttons">
+                <button id="resetBtn" class="btn">Reset</button>
+                <button id="invertBtn" class="btn">Invert</button>
+            </div>
+        </div>
+
+        <div class="viewer-container">
+            <div id="dicomImage" class="dicom-canvas"></div>
+        </div>
+
+        <div class="info-panel">
+            <h3>Image Information</h3>
+            <div id="imageInfo" class="info-content">
+                <p>No DICOM file loaded</p>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h3>Controls</h3>
+            <ul>
+                <li><strong>Left Click + Drag:</strong> Window/Level adjustment</li>
+                <li><strong>Right Click + Drag:</strong> Pan</li>
+                <li><strong>Mouse Wheel:</strong> Zoom in/out</li>
+                <li><strong>Reset:</strong> Reset image to original state</li>
+                <li><strong>Invert:</strong> Invert image colors</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
